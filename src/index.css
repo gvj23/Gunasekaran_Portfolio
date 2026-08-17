@@ -1,0 +1,64 @@
+:root {
+  --bg: #12151a;
+  --panel: #1b1f27;
+  --panel-2: #20242e;
+  --border: #2a2f3a;
+  --border-hover: #3a4150;
+  --text: #e7e9ee;
+  --text-dim: #8b93a3;
+  --text-faint: #5b6373;
+  --amber: #e8a33d;
+  --amber-dim: #8a651f;
+  --green: #5fd68a;
+  --green-dim: #2e5c40;
+  --red: #e05c53;
+  --mono: "IBM Plex Mono", "Courier New", monospace;
+  --sans: "IBM Plex Sans", -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--amber-dim);
+  color: var(--text);
+}
+
+a {
+  color: var(--amber);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

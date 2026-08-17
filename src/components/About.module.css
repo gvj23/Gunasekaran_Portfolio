@@ -1,0 +1,9 @@
+.section {
+  padding: 56px 0;
+}
+
+.text {
+  color: var(--text-dim);
+  font-size: 15.5px;
+  max-width: 680px;
+}

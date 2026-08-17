@@ -1,0 +1,52 @@
+.section {
+  padding: 56px 0;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 28px 28px 24px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: 13.5px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.key {
+  color: var(--text-faint);
+}
+
+.val {
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.copyBtn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-faint);
+  font-family: var(--mono);
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.copyBtn:hover {
+  border-color: var(--amber);
+  color: var(--amber);
+}

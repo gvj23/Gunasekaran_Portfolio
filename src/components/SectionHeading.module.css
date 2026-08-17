@@ -1,0 +1,32 @@
+.head {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.index {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.title {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+
+.title::before {
+  content: "// ";
+  color: var(--amber-dim);
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}

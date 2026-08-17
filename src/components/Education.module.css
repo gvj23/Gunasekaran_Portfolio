@@ -1,0 +1,28 @@
+.section {
+  padding: 56px 0;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.degree {
+  font-weight: 600;
+  font-size: 14.5px;
+}
+
+.school {
+  font-size: 13.5px;
+  color: var(--text-dim);
+  font-family: var(--mono);
+}
