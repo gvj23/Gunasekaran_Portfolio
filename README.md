@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Opens at http://localhost:5173
+Opens at https://gunaupdates.netlify.app
 
 ## Build for production
 
